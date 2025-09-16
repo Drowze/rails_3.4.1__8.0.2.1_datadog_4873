@@ -61,3 +61,7 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
+
+gem "karafka", "~> 2.5"
+
+gem "datadog", "~> 2.20"
